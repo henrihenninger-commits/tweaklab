@@ -1,8 +1,8 @@
 # TWEAKLAB
 
-Windows-11-Tweaks mit Vorschau, Backup und Rückgängig-Knopf.
+Tweaks für Windows 10 und 11 mit Vorschau, Backup und Rückgängig-Knopf.
 
-**[Setup herunterladen](https://github.com/henrihenninger-commits/tweaklab/releases/latest/download/TweakLabApp-win-Setup.exe)** (Windows 11, 64 Bit)
+**[Setup herunterladen](https://github.com/henrihenninger-commits/tweaklab/releases/latest/download/TweakLabApp-win-Setup.exe)** (Windows 11 oder Windows 10 ab Version 2004, 64 Bit)
 
 - Zeigt jeden Wert, bevor er geändert wird, und sichert den alten.
 - Leistungs-Check: findet Bremsen wie eine zu niedrige Bildwiederholrate oder langsamen RAM.
