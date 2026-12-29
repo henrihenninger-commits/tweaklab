@@ -1,19 +1,24 @@
 # Orbtune
 
-Hieß früher TWEAKLAB. Tweaks für Windows 10 und 11 mit Vorschau, Backup und Rückgängig-Knopf.
+Formerly TWEAKLAB. Tweaks for Windows 10 and 11 with preview, backup and an undo button.
 
-**[Setup herunterladen](https://github.com/henrihenninger-commits/tweaklab/releases/latest/download/Orbtune-Setup.exe)** (Windows 11 oder Windows 10 ab Version 2004, 64 Bit)
+**[Download setup](https://github.com/henrihenninger-commits/tweaklab/releases/latest/download/Orbtune-Setup.exe)** (Windows 11 or Windows 10 version 2004 and later, 64-bit)
 
-- Zeigt jeden Wert, bevor er geändert wird, und sichert den alten.
-- Leistungs-Check: findet Bremsen wie eine zu niedrige Bildwiederholrate oder langsamen RAM.
-- Autostart aufräumen, ohne etwas zu löschen.
-- Neue Versionen installiert die App beim Start selbst.
+- Shows every value before it is changed, and backs up the old one.
+- Performance Check: finds slowdowns such as a refresh rate that is set too low or slow RAM.
+- Tidy up startup programs without deleting anything.
+- The app installs new versions by itself when it starts.
+- In English and German (Settings > Language / Sprache).
 
-## Gut zu wissen
+## Good to know
 
-- Das Setup ist nicht signiert. Windows warnt deshalb vor einem unbekannten Herausgeber.
-- Fehlt die .NET 10 Desktop Runtime, lädt das Setup sie von Microsoft (etwa 60 MB).
-- Die meisten Tweaks bringen keine messbaren FPS. Die App sagt bei jedem dazu, wie gut die Wirkung belegt ist.
-- Deinstallieren macht die Tweaks nicht rückgängig. Klick vorher im Restore Center auf „Alles rückgängig machen“.
+- The setup is not signed. That is why Windows warns about an unknown publisher.
+- If the .NET 10 Desktop Runtime is missing, the setup downloads it from Microsoft (about 60 MB).
+- Most tweaks bring no measurable FPS. The app tells you for each one how well its effect is proven.
+- Uninstalling does not undo the tweaks. Click “Reset everything” in the Restore Center first.
 
-Nutzung auf eigene Gefahr. Hier liegen nur die fertigen Versionen, nicht der Quellcode.
+Use at your own risk. Only the finished versions are here, not the source code.
+
+## Deutsch
+
+Orbtune startet auf Englisch. Deutsch stellst du unter Settings > Language / Sprache ein. Das Setup ist nicht signiert, deshalb warnt Windows vor einem unbekannten Herausgeber. Deinstallieren macht die Tweaks nicht rückgängig: Klick vorher im Restore Center auf „Alles zurücksetzen“ („Reset everything“). Nutzung auf eigene Gefahr.
